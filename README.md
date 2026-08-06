@@ -71,7 +71,7 @@ Agriculture-focused web project based on smart irrigation concepts.
 📧 Email: **rajputpranav611@gmail.com**
 
 💼 LinkedIn:
-https://www.linkedin.com/in/pranav-baria/
+https://www.linkedin.com/in/pranav-baria-a3a6292a0
 
 🌐 Portfolio:
 https://farmlens-ai-alpha.vercel.app/
