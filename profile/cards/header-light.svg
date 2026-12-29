@@ -1961,9 +1961,10 @@
 <rect class="bg-sq" x="1116" y="199" width="15" height="15" rx="3" fill="#F08A80" opacity="0.55" />
 <rect class="bg-sq" x="1116" y="218" width="15" height="15" rx="3" fill="#F1E2DD" opacity="0.55" />
 
-    <text class="txt" x="470" y="290" font-size="22" font-weight="700">CSE student building AI-powered products, Agentic AI systems &amp; full-stack apps</text>
-    <text class="sec" x="470" y="330" font-size="18">📍 Vadodara, Gujarat, India  ·  @rajputpranav611-byte</text>
-    <rect x="470" y="355" width="760" height="2" fill="#EAD3CC" />
-    <text class="sec" x="470" y="384" font-size="15">github.com/rajputpranav611-byte  ·  AI &amp; Full-Stack Builder</text>
+    <text class="txt" x="470" y="276" font-size="20" font-weight="700">CSE student building AI-powered products, Agentic AI &amp;</text>
+    <text class="txt" x="470" y="304" font-size="20" font-weight="700">systems full-stack apps</text>
+    <text class="sec" x="470" y="338" font-size="17">📍 Vadodara, Gujarat, India  ·  @rajputpranav611-byte</text>
+    <rect x="470" y="360" width="760" height="2" fill="#EAD3CC" />
+    <text class="sec" x="470" y="388" font-size="15">github.com/rajputpranav611-byte  ·  AI &amp; Full-Stack Builder</text>
   
 </svg>

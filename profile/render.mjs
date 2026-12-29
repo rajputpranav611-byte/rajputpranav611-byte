@@ -327,13 +327,25 @@ async function renderHeader(mode, faceGrid) {
     }
   `;
 
+  const roleWords = config.role.split(' ');
+  let roleLine1 = '';
+  let roleLine2 = '';
+  for (const w of roleWords) {
+    if ((roleLine1 + ' ' + w).trim().length <= 54) {
+      roleLine1 = (roleLine1 + ' ' + w).trim();
+    } else {
+      roleLine2 = (roleLine2 + ' ' + w).trim();
+    }
+  }
+
   const body = `
     ${faceRects}
     ${nameSquares}
-    <text class="txt" x="${gridX}" y="290" font-size="22" font-weight="700">${esc(config.role)}</text>
-    <text class="sec" x="${gridX}" y="330" font-size="18">📍 ${esc(config.location)}  ·  @${esc(config.username)}</text>
-    <rect x="${gridX}" y="355" width="760" height="2" fill="${palette.border}" />
-    <text class="sec" x="${gridX}" y="384" font-size="15">github.com/${esc(config.username)}  ·  AI &amp; Full-Stack Builder</text>
+    <text class="txt" x="${gridX}" y="276" font-size="20" font-weight="700">${esc(roleLine1)}</text>
+    ${roleLine2 ? `<text class="txt" x="${gridX}" y="304" font-size="20" font-weight="700">${esc(roleLine2)}</text>` : ''}
+    <text class="sec" x="${gridX}" y="338" font-size="17">📍 ${esc(config.location)}  ·  @${esc(config.username)}</text>
+    <rect x="${gridX}" y="360" width="760" height="2" fill="${palette.border}" />
+    <text class="sec" x="${gridX}" y="388" font-size="15">github.com/${esc(config.username)}  ·  AI &amp; Full-Stack Builder</text>
   `;
 
   return wrapSvg({ width: w, height: h, palette, fontCss, extraCss, body, title: `${config.name} Header` });
@@ -863,7 +875,7 @@ for (const mode of ['light', 'dark']) {
 
 // Generate README.md with <picture> prefers-color-scheme
 function pic(name, alt, width = '100%') {
-  return `<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/${name}-dark.svg"><img src="profile/cards/${name}-light.svg" alt="${esc(alt)}" width="${width}"></picture>`;
+  return `<img src="profile/cards/${name}-light.svg" alt="${esc(alt)}" width="${width}">`;
 }
 
 const projectPairs = [];
