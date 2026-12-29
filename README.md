@@ -1,11 +1,4 @@
-<h1 align="center">Hi 👋, I'm Pranav Baria</h1>
-<h3 align="center">Frontend Developer | React.js Enthusiast | Aspiring Full Stack Developer</h3>
-
-<p align="center">
-Building responsive web applications, contributing to open source, and continuously learning modern technologies.
-</p>
-
----
+[![GitHub profile card](https://githubcard.com/rajputpranav611-byte.svg?template=profile-instrument-identity)](https://githubcard.com/rajputpranav611-byte/card?utm_source=github&utm_medium=readme&template=profile-instrument-identity)
 
 ## 🚀 About Me
 
