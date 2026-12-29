@@ -1,0 +1,130 @@
+{
+  "username": "rajputpranav611-byte",
+  "name": "PRANAV",
+  "role": "CSE student building AI-powered products, Agentic AI systems & full-stack apps",
+  "location": "Vadodara, Gujarat, India",
+  "photo": "profile/avtar.jpg",
+  "photoCrop": {
+    "leftRatio": 0.34,
+    "topRatio": 0.27,
+    "sizeRatio": 0.38
+  },
+  "about": [
+    {
+      "message": "Building Doctor Circuit, a Gemma-powered electronics troubleshooting co-pilot",
+      "date": "today"
+    },
+    {
+      "message": "Learning Agentic AI, LangGraph, LangChain, MCP, Python & Machine Learning",
+      "date": "this week"
+    },
+    {
+      "message": "Shipped FarmLens AI; built TraceForge and Adhikar",
+      "date": "last month"
+    },
+    {
+      "message": "Started coding and building software projects",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    { "name": "Python", "slug": "python" },
+    { "name": "Java", "slug": "java" },
+    { "name": "JavaScript", "slug": "javascript" },
+    { "name": "TypeScript", "slug": "typescript" },
+    { "name": "React", "slug": "react" },
+    { "name": "Node.js", "slug": "nodedotjs" },
+    { "name": "FastAPI", "slug": "fastapi" },
+    { "name": "Tailwind CSS", "slug": "tailwindcss" },
+    { "name": "LangGraph", "slug": "langgraph" },
+    { "name": "LangChain", "slug": "langchain" },
+    { "name": "MCP", "slug": "mcp" },
+    { "name": "Gemini API", "slug": "googlegemini" },
+    { "name": "TensorFlow.js", "slug": "tensorflow" },
+    { "name": "scikit-learn", "slug": "scikitlearn" },
+    { "name": "XGBoost", "slug": "xgboost" },
+    { "name": "MongoDB", "slug": "mongodb" }
+  ],
+  "achievements": {
+    "hackerrank": [
+      { "month": "Oct 2026", "rank": "#2,237", "percentile": "Top 55%", "fill": 5 },
+      { "month": "Sep 2026", "rank": "#577", "percentile": "Top 19%", "fill": 9 },
+      { "month": "Aug 2026", "rank": "#885", "percentile": "Top 45%", "fill": 6 }
+    ],
+    "items": [
+      "Hackathon Ranking: 106th / 1,609 participants (Top 150)",
+      "SIH Internal Qualifier: Project Satyaksh (Primary ML Trainer)",
+      "Graph Hacks: Team Lead O(1) Alpha — TraceForge (FalkorDB + MCP)",
+      "Open Source: GSSoC 2026 (2 merged PRs in Agrotech) & ELUSOC 2026",
+      "AWS Academy Cloud Foundations Graduate (20-hr badge)",
+      "IT Specialist: HTML & CSS (912/1000) & JavaScript Certified",
+      "AI Builder: Shipped FarmLens AI, Doctor Circuit, TraceForge & Adhikar"
+    ]
+  },
+  "projects": [
+    {
+      "name": "FarmLens AI",
+      "url": "https://github.com/rajputpranav611-byte/farmlens-ai",
+      "description": "AI agriculture platform that analyzes crop images, identifies diseases and gives treatment advice.",
+      "language": "JavaScript",
+      "tags": ["React", "TensorFlow.js", "Gemini AI"]
+    },
+    {
+      "name": "Doctor Circuit",
+      "url": "https://github.com/rajputpranav611-byte/Doctor-Circuit",
+      "description": "AI electronics troubleshooting co-pilot analyzing circuit photos, Arduino code and fault symptoms.",
+      "language": "TypeScript",
+      "tags": ["Gemma", "Arduino", "Cloudflare"]
+    },
+    {
+      "name": "TraceForge",
+      "url": "https://github.com/rajputpranav611-byte/trace-forge",
+      "description": "Graph investigation platform for exploring service dependencies, failures and AI-agent workflows.",
+      "language": "Python",
+      "tags": ["FalkorDB", "MCP", "AI Agents"]
+    },
+    {
+      "name": "Adhikar",
+      "url": "https://github.com/rajputpranav611-byte/adhikar",
+      "description": "AI public rights platform classifying issues to generate complaint drafts, notices and RTI apps.",
+      "language": "JavaScript",
+      "tags": ["React", "Supabase", "Gemini AI"]
+    },
+    {
+      "name": "Student Survival Dashboard",
+      "url": "https://github.com/rajputpranav611-byte/Student-Survival-Dashboard",
+      "description": "Responsive productivity dashboard for managing student schedules, tasks and daily activities.",
+      "language": "JavaScript",
+      "tags": ["React", "Tailwind", "Productivity"]
+    },
+    {
+      "name": "Agrotech-v1",
+      "url": "https://github.com/rajputpranav611-byte/Agrotech-v1",
+      "description": "Smart irrigation web application with open-source contributions merged during GSSoC 2026.",
+      "language": "HTML",
+      "tags": ["GSSoC 2026", "Smart Irrigation", "Web"]
+    }
+  ],
+  "links": [
+    { "label": "GitHub", "url": "https://github.com/rajputpranav611-byte", "slug": "github" },
+    { "label": "LinkedIn", "url": "https://linkedin.com/in/pranav-baria-a3a6292a0", "slug": "linkedin" },
+    { "label": "Portfolio", "url": "https://farmlens-ai-alpha.vercel.app/", "slug": "vercel" },
+    { "label": "Email", "url": "mailto:rajputpranav611@gmail.com", "slug": "gmail" }
+  ],
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
