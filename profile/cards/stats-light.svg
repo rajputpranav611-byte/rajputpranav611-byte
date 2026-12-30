@@ -47,7 +47,7 @@
 <rect class="blk" style="animation-delay:0.30s" x="68" y="188" width="56" height="14" rx="3" fill="#E1141A" />
 <rect class="blk" style="animation-delay:0.36s" x="68" y="170" width="56" height="14" rx="3" fill="#E1141A" />
 <rect class="blk" style="animation-delay:0.42s" x="68" y="152" width="56" height="14" rx="3" fill="#E1141A" />
-<text class="txt" x="96" y="126" font-size="16" font-weight="700" text-anchor="middle">144</text><text class="sec" x="96" y="310" font-size="14" text-anchor="middle">Commits</text><rect class="blk" style="animation-delay:0.14s" x="176" y="278" width="56" height="14" rx="3" fill="#F7C6BF" />
+<text class="txt" x="96" y="126" font-size="16" font-weight="700" text-anchor="middle">147</text><text class="sec" x="96" y="310" font-size="14" text-anchor="middle">Commits</text><rect class="blk" style="animation-delay:0.14s" x="176" y="278" width="56" height="14" rx="3" fill="#F7C6BF" />
 <rect class="blk" style="animation-delay:0.20s" x="176" y="260" width="56" height="14" rx="3" fill="#F7C6BF" />
 <rect class="blk" style="animation-delay:0.26s" x="176" y="242" width="56" height="14" rx="3" fill="#F7C6BF" />
 <text class="txt" x="204" y="216" font-size="16" font-weight="700" text-anchor="middle">5</text><text class="sec" x="204" y="310" font-size="14" text-anchor="middle">PRs</text><rect class="blk" style="animation-delay:0.28s" x="284" y="278" width="56" height="14" rx="3" fill="#F7C6BF" />

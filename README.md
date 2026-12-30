@@ -35,6 +35,7 @@
 <p align="center">
   <a href="https://github.com/rajputpranav611-byte"><img src="profile/cards/link-1-light.svg" alt="GitHub" width="23%"></a>
   <a href="https://linkedin.com/in/pranav-baria-a3a6292a0"><img src="profile/cards/link-2-light.svg" alt="LinkedIn" width="23%"></a>
+  <a href="https://farmlens-ai-alpha.vercel.app/"><img src="profile/cards/link-3-light.svg" alt="Portfolio" width="23%"></a>
   <a href="mailto:rajputpranav611@gmail.com"><img src="profile/cards/link-4-light.svg" alt="Email" width="23%"></a>
 </p>
 

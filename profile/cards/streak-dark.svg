@@ -81,9 +81,9 @@
 <rect x="128" y="146" width="13" height="13" rx="2.5" fill="#24100F" />
 <rect x="128" y="162" width="13" height="13" rx="2.5" fill="#24100F" />
 <rect x="128" y="178" width="13" height="13" rx="2.5" fill="#24100F" />
-<rect class="streak-sq" style="animation-delay:0.30s" x="144" y="82" width="13" height="13" rx="2.5" fill="#FF5A5E" />
-<rect class="streak-sq" style="animation-delay:0.35s" x="144" y="98" width="13" height="13" rx="2.5" fill="#FF5A5E" />
-<rect class="streak-sq" style="animation-delay:0.40s" x="144" y="114" width="13" height="13" rx="2.5" fill="#FF5A5E" />
+<rect x="144" y="82" width="13" height="13" rx="2.5" fill="#9A1218" />
+<rect x="144" y="98" width="13" height="13" rx="2.5" fill="#FF5A5E" />
+<rect x="144" y="114" width="13" height="13" rx="2.5" fill="#9A1218" />
 <rect x="144" y="130" width="13" height="13" rx="2.5" fill="#24100F" />
 <rect x="144" y="146" width="13" height="13" rx="2.5" fill="#24100F" />
 <rect x="144" y="162" width="13" height="13" rx="2.5" fill="#24100F" />
@@ -396,18 +396,19 @@
 <rect x="848" y="146" width="13" height="13" rx="2.5" fill="#24100F" />
 <rect x="848" y="162" width="13" height="13" rx="2.5" fill="#24100F" />
 <rect x="848" y="178" width="13" height="13" rx="2.5" fill="#24100F" />
-<rect x="864" y="82" width="13" height="13" rx="2.5" fill="#E1141A" />
-<rect x="864" y="98" width="13" height="13" rx="2.5" fill="#9A1218" />
-<rect x="864" y="114" width="13" height="13" rx="2.5" fill="#E1141A" />
+<rect class="streak-sq" style="animation-delay:0.30s" x="864" y="82" width="13" height="13" rx="2.5" fill="#FF5A5E" />
+<rect class="streak-sq" style="animation-delay:0.35s" x="864" y="98" width="13" height="13" rx="2.5" fill="#FF5A5E" />
+<rect class="streak-sq" style="animation-delay:0.40s" x="864" y="114" width="13" height="13" rx="2.5" fill="#FF5A5E" />
+<rect class="streak-sq" style="animation-delay:0.45s" x="864" y="130" width="13" height="13" rx="2.5" fill="#FF5A5E" />
 
     <g transform="translate(915, 86)">
       <text class="sec" x="0" y="14" font-size="14">TOTAL CONTRIBUTIONS</text>
-      <text class="txt" x="0" y="44" font-size="28" font-weight="700">180</text>
+      <text class="txt" x="0" y="44" font-size="28" font-weight="700">183</text>
       <text class="sec" x="0" y="84" font-size="14">CURRENT STREAK</text>
-      <text class="txt" x="0" y="112" font-size="24" font-weight="700">3 days</text>
+      <text class="txt" x="0" y="112" font-size="24" font-weight="700">4 days</text>
       <text class="sec" x="175" y="84" font-size="14">LONGEST STREAK</text>
-      <text x="175" y="112" font-size="24" font-weight="700" fill="#E1141A">3 days</text>
-      <text class="sec" x="175" y="134" font-size="11">2026-02-15 → 2026-02-17</text>
+      <text x="175" y="112" font-size="24" font-weight="700" fill="#E1141A">4 days</text>
+      <text class="sec" x="175" y="134" font-size="11">2026-12-27 → 2026-12-30</text>
     </g>
   
 </svg>
