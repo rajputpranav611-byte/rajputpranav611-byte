@@ -402,6 +402,7 @@
 <rect class="streak-sq" style="animation-delay:0.45s" x="864" y="130" width="13" height="13" rx="2.5" fill="#9A0B10" />
 <rect x="864" y="146" width="13" height="13" rx="2.5" fill="#F1E2DD" />
 <rect x="864" y="162" width="13" height="13" rx="2.5" fill="#F1E2DD" />
+<rect x="864" y="178" width="13" height="13" rx="2.5" fill="#F1E2DD" />
 
     <g transform="translate(915, 86)">
       <text class="sec" x="0" y="14" font-size="14">TOTAL CONTRIBUTIONS</text>
